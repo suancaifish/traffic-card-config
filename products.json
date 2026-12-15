@@ -25,18 +25,18 @@
   "stores": [
     {
       "enabled": true,
-      "openType": "auto",
+      "openType": "direct",
       "image": "https://cdn.html2.link/images/Xpsa2O5ZV-DxDO1VfL6TR/9iP5xwpLDlYAKcsAasTGq.png",
       "link": "https://haoka.kakatx.com/web/#/?token=MjczMzg0fDE3OTcyNDMyNjAyODRoYW9rYTY2Ng"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "openType": "auto",
       "image": "https://cdn.html2.link/images/Xpsa2O5ZV-DxDO1VfL6TR/jMsC3O1XvCZ0FO7FOttXW.png",
       "link": "https://web.haokalingqu.com/home/af19800cc6613303"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "openType": "auto",
       "image": "https://cdn.html2.link/images/Xpsa2O5ZV-DxDO1VfL6TR/XMTQ4hdthEINY_AXwry9k.png",
       "link": "https://h5.dandanhou.net/index?k=OVBjUEh0VnZKSVE9"
