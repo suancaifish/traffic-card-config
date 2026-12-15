@@ -2,17 +2,17 @@
   "hotCards": [
     {
       "enabled": true,
-      "title": "广电飞甜卡【230G】",
-      "description": "",
-      "image": "https://haokaapi.lot-ml.com/upload/ProductUpDateImage/20261021/57dc222105634cac8d20a16e818bc113.jpg",
-      "link": "https://web.haokalingqu.com/pdetails?tk=af19800cc6613303&pro=1ca5b53f89089b1b"
-    },
-    {
-      "enabled": true,
       "title": "中国广电-冬墨卡发全国192G",
       "description": "",
       "image": "https://haoka.kakatx.com/haoka/profile/upload/2026/12/07/%EF%BC%88%E5%86%AC%E5%A2%A8%E5%8D%A1%EF%BC%89%E5%B9%BF%E7%94%B5%E4%B8%BB%E5%9B%BE-%E6%81%A2%E5%A4%8D%E7%9A%84_20261207170124A870.jpg",
       "link": "https://haoka.kakatx.com/web/#/pages/detail/type?agent_id=273384&goods_id=15623"
+    },
+    {
+      "enabled": true,
+      "title": "广电飞甜卡【230G】",
+      "description": "",
+      "image": "https://haokaapi.lot-ml.com/upload/ProductUpDateImage/20261021/57dc222105634cac8d20a16e818bc113.jpg",
+      "link": "https://web.haokalingqu.com/pdetails?tk=af19800cc6613303&pro=1ca5b53f89089b1b"
     },
     {
       "enabled": true,
