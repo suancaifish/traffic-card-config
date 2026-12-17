@@ -2,10 +2,17 @@
   "hotCards": [
     {
       "enabled": true,
-      "title": "中国广电-冬墨卡发全国192G",
+      "title": "中国广电-冬庭卡发全国192G",
       "description": "",
-      "image": "https://haoka.kakatx.com/haoka/profile/upload/2026/12/07/%EF%BC%88%E5%86%AC%E5%A2%A8%E5%8D%A1%EF%BC%89%E5%B9%BF%E7%94%B5%E4%B8%BB%E5%9B%BE-%E6%81%A2%E5%A4%8D%E7%9A%84_20261207170124A870.jpg",
-      "link": "https://haoka.kakatx.com/web/#/pages/detail/type?agent_id=273384&goods_id=15623"
+      "image": "https://haoka.kakatx.com/haoka/profile/upload/2026/12/15/%EF%BC%88%E5%86%AC%E5%BA%AD%E5%8D%A1%EF%BC%89%E5%B9%BF%E7%94%B5%E4%B8%BB%E5%9B%BE-%E6%81%A2%E5%A4%8D%E7%9A%84_20261215155928A081.jpg",
+      "link": "https://haoka.kakatx.com/web/#/pages/detail/type?agent_id=273384&goods_id=15687"
+    },
+    {
+      "enabled": true,
+      "title": "中国广电-冬阳卡发全国192G",
+      "description": "",
+      "image": "https://haoka.kakatx.com/haoka/profile/upload/2026/12/15/%EF%BC%88%E5%86%AC%E9%98%B3%E5%8D%A1%EF%BC%89%E5%B9%BF%E7%94%B5%E4%B8%BB%E5%9B%BE_20261215154919A076.jpg",
+      "link": "https://haoka.kakatx.com/web/#/pages/detail/type?agent_id=273384&goods_id=15685"
     },
     {
       "enabled": true,
